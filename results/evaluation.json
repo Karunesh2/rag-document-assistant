@@ -1,0 +1,251 @@
+{
+  "num_questions": 14,
+  "retriever": "tfidf-cosine",
+  "chunk_size_words": 120,
+  "overlap_words": 30,
+  "min_confidence": 0.1,
+  "metrics": {
+    "recall@1": 0.9286,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "mrr": 0.9643,
+    "citation_hit_rate": 0.9286,
+    "refusal_rate": 0.0
+  },
+  "per_question": [
+    {
+      "question": "Why is a single accelerometer axis threshold fragile for fall detection?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2434
+    },
+    {
+      "question": "Which engineered features describe a fall pattern in accelerometer windows?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2368
+    },
+    {
+      "question": "Why split fall detection data by person instead of by random window?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1742
+    },
+    {
+      "question": "What privacy advantage do accelerometers have over cameras for fall monitoring?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2328
+    },
+    {
+      "question": "What is hallucination in a language model and how does retrieval grounding help?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "fall_detection.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2464
+    },
+    {
+      "question": "Why should chunks overlap and keep their source document metadata?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2461
+    },
+    {
+      "question": "What is the vocabulary mismatch weakness of TF-IDF retrieval compared with embeddings?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "fall_detection.md",
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2796
+    },
+    {
+      "question": "How do recall at k and mean reciprocal rank evaluate a RAG system?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2151
+    },
+    {
+      "question": "What should be on the checklist before moving to Melbourne for a master's degree?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.27
+    },
+    {
+      "question": "How does the myki card and the Free Tram Zone work in Melbourne?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2811
+    },
+    {
+      "question": "How should study planning be built around assignment deadlines and exams?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1933
+    },
+    {
+      "question": "What is data leakage and how does it make model evaluation lie?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1573
+    },
+    {
+      "question": "Why can accuracy be misleading with imbalanced data and a rare class?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2592
+    },
+    {
+      "question": "What is the difference between precision and recall?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 2,
+      "citation_hit": false,
+      "refused": false,
+      "confidence": 0.1853
+    }
+  ]
+}
