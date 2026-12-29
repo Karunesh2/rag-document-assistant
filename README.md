@@ -1,9 +1,11 @@
 # RAG Document Assistant
+[![Tests](https://github.com/Karunesh2/rag-document-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/Karunesh2/rag-document-assistant/actions/workflows/tests.yml)
 
 Document question-answering with **citations, measured evaluation, and a refusal
 guardrail** — built as a retrieval baseline with an LLM-ready architecture.
 
 > **Honest scope:** this project does **not** use a language model and does not
+
 > generate text. It retrieves passages with TF-IDF and quotes them verbatim,
 > each with a `[source#chunk]` citation. If nothing retrieved clears the
 > confidence threshold, it refuses instead of guessing. Embeddings and LLM
