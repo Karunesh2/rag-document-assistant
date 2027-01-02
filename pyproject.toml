@@ -4,17 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rag-document-assistant"
-version = "0.1.0"
-description = "Extractive document QA with citations: TF-IDF retrieval baseline, evaluation harness, FastAPI service. LLM-ready architecture, no LLM generation yet."
+version = "0.2.0"
+description = "Document QA with citations and refusal: PDF ingestion, TF-IDF / LSA-embedding / hybrid retrieval, evaluation harness, FastAPI demo, optional guarded local-LLM generation."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Karunesh (Ragnar)" }]
-keywords = ["rag", "retrieval", "tf-idf", "fastapi", "evaluation", "citations"]
+keywords = ["rag", "retrieval", "tf-idf", "embeddings", "pdf", "fastapi", "evaluation", "citations"]
 dependencies = [
     "fastapi>=0.110",
     "numpy>=1.26",
     "pydantic>=2.6",
+    "pypdf>=4.0",
     "scikit-learn>=1.4",
     "uvicorn>=0.29",
 ]

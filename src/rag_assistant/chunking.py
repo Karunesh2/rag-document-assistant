@@ -1,10 +1,4 @@
-"""Word-based chunking with overlap.
-
-Chunk size and overlap are measured in words, which keeps chunks
-roughly uniform for TF-IDF regardless of line length. Overlap means a
-fact that straddles a chunk boundary still appears whole in at least
-one chunk.
-"""
+"""Word-based chunking with overlap; PDF page metadata is preserved."""
 
 from __future__ import annotations
 
@@ -18,6 +12,7 @@ def chunk_document(
     document: Document,
     chunk_size: int = DEFAULT_CHUNK_SIZE,
     overlap: int = DEFAULT_OVERLAP,
+    start_index: int = 0,
 ) -> list[Chunk]:
     """Split one document into overlapping word chunks."""
     if chunk_size <= 0:
@@ -36,8 +31,9 @@ def chunk_document(
         chunks.append(
             Chunk(
                 source=document.source,
-                chunk_index=len(chunks),
+                chunk_index=start_index + len(chunks),
                 text=" ".join(piece),
+                page=document.page,
             )
         )
         if start + chunk_size >= len(words):
@@ -50,8 +46,16 @@ def chunk_documents(
     chunk_size: int = DEFAULT_CHUNK_SIZE,
     overlap: int = DEFAULT_OVERLAP,
 ) -> list[Chunk]:
-    """Chunk every document, preserving each source and chunk index."""
+    """Chunk every document.
+
+    Indices restart per source but continue across one PDF's pages,
+    so ``[file.pdf p.2 #5]`` is unique within the file.
+    """
     chunks: list[Chunk] = []
+    next_index: dict[str, int] = {}
     for document in documents:
-        chunks.extend(chunk_document(document, chunk_size, overlap))
+        start = next_index.get(document.source, 0)
+        made = chunk_document(document, chunk_size, overlap, start_index=start)
+        next_index[document.source] = start + len(made)
+        chunks.extend(made)
     return chunks

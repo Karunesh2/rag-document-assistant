@@ -1,23 +1,35 @@
-"""RAG document assistant: retrieval baseline with cited, extractive answers.
+"""RAG document assistant: cited document QA, honest scope.
 
-Honest scope: this package retrieves passages with TF-IDF and quotes
-them with citations. It does not generate text with a language model.
-The retriever interface is the seam where embeddings, and later an
-LLM generation step over retrieved passages, would slot in.
+Retrieval: TF-IDF baseline, LSA embeddings, or hybrid — all local,
+no model download, no API key. Answers are extractive by default;
+an optional guarded local-LLM layer (Ollama) can rewrite answers
+only from cited passages, with extractive fallback. PDFs are
+ingested page by page with page citations.
 """
 
 from .answering import answer_question
 from .chunking import chunk_document, chunk_documents
 from .evaluation import evaluate, load_qa_set
-from .ingestion import documents_from_texts, load_documents
+from .generation import ExtractiveGenerator, OllamaGenerator
+from .ingestion import documents_from_texts, load_documents, load_pdf
 from .models import Answer, Chunk, Document, Passage, RetrievedChunk
-from .retrieval import Retriever, TfidfRetriever
+from .retrieval import (
+    HybridRetriever,
+    LsaEmbeddingRetriever,
+    Retriever,
+    TfidfRetriever,
+    make_retriever,
+)
 from .service import RagAssistant
 
 __all__ = [
     "Answer",
     "Chunk",
     "Document",
+    "ExtractiveGenerator",
+    "HybridRetriever",
+    "LsaEmbeddingRetriever",
+    "OllamaGenerator",
     "Passage",
     "RagAssistant",
     "RetrievedChunk",
@@ -29,7 +41,9 @@ __all__ = [
     "documents_from_texts",
     "evaluate",
     "load_documents",
+    "load_pdf",
     "load_qa_set",
+    "make_retriever",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"

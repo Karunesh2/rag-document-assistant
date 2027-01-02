@@ -1,1 +1,350 @@
-[{"expected_sources":["fall_detection.md"],"question":"Why is a single accelerometer axis threshold fragile for fall detection?"},{"expected_sources":["fall_detection.md"],"question":"Which engineered features describe a fall pattern in accelerometer windows?"},{"expected_sources":["fall_detection.md"],"question":"Why split fall detection data by person instead of by random window?"},{"expected_sources":["fall_detection.md"],"question":"What privacy advantage do accelerometers have over cameras for fall monitoring?"},{"expected_sources":["rag_systems.md"],"question":"What is hallucination in a language model and how does retrieval grounding help?"},{"expected_sources":["rag_systems.md"],"question":"Why should chunks overlap and keep their source document metadata?"},{"expected_sources":["rag_systems.md"],"question":"What is the vocabulary mismatch weakness of TF-IDF retrieval compared with embeddings?"},{"expected_sources":["rag_systems.md"],"question":"How do recall at k and mean reciprocal rank evaluate a RAG system?"},{"expected_sources":["melbourne_study_planning.md"],"question":"What should be on the checklist before moving to Melbourne for a master's degree?"},{"expected_sources":["melbourne_study_planning.md"],"question":"How does the myki card and the Free Tram Zone work in Melbourne?"},{"expected_sources":["melbourne_study_planning.md"],"question":"How should study planning be built around assignment deadlines and exams?"},{"expected_sources":["ml_evaluation.md"],"question":"What is data leakage and how does it make model evaluation lie?"},{"expected_sources":["ml_evaluation.md"],"question":"Why can accuracy be misleading with imbalanced data and a rare class?"},{"expected_sources":["ml_evaluation.md"],"question":"What is the difference between precision and recall?"}]
+[
+  {
+    "question": "Why is a single accelerometer axis threshold fragile for fall detection?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "Which engineered features describe a fall pattern in accelerometer windows?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "Why split fall detection data by person instead of by random window?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "What privacy advantage do accelerometers have over cameras for fall monitoring?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "What does the ADXL345 accelerometer measure along the x y and z axes?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "What pattern does a real fall show with free-fall dip impact peak and stillness?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "Why is recall important and precision also important for a fall detector?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "Where can fall classification processing happen on the device or nearby phone?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "What should happen after impact stillness is confirmed before notifying a carer?",
+    "expected_sources": [
+      "fall_detection.md"
+    ]
+  },
+  {
+    "question": "What is hallucination in a language model and how does retrieval grounding help?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "Why should chunks overlap and keep their source document metadata?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "What is the vocabulary mismatch weakness of TF-IDF retrieval compared with embeddings?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "How do recall at k and mean reciprocal rank evaluate a RAG system?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "What are the offline indexing and online querying halves of a RAG pipeline?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "Why are chunks that are too large or too small bad for retrieval quality?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "How does a TF-IDF index score chunks by keyword overlap and cosine similarity?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "What does citation hit rate check in the final RAG answer?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "What should a RAG system do when nothing retrieved is relevant refusal?",
+    "expected_sources": [
+      "rag_systems.md"
+    ]
+  },
+  {
+    "question": "What should be on the checklist before moving to Melbourne for a master's degree?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "How does the myki card and the Free Tram Zone work in Melbourne?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "How should study planning be built around assignment deadlines and exams?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "Why inspect longer-term Melbourne rentals in person instead of trusting listing photos?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "What is the largest line item in a student budget rent groceries transport?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "How does weekly revision beat rereading everything the night before an exam?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "Where can students find study partners clubs course group chats hackathons?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "What digital copies of passport visa enrolment lease should be backed up?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "Why do suburbs on a direct tram or train line beat a cheaper room with long commuting?",
+    "expected_sources": [
+      "melbourne_study_planning.md"
+    ]
+  },
+  {
+    "question": "What is data leakage and how does it make model evaluation lie?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "Why can accuracy be misleading with imbalanced data and a rare class?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "What is the difference between precision and recall?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "Why should every machine learning project start with a simple baseline?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "What are train validation and test sets used for in model evaluation?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "How does scaling features using whole dataset statistics cause leakage?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "What does the F1 score balance and what does a confusion matrix show?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "Why does cross-validation give a more stable estimate than a single split?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "What should honest reporting include dataset size split strategy baseline limitations?",
+    "expected_sources": [
+      "ml_evaluation.md"
+    ]
+  },
+  {
+    "question": "How many credit points is the RMIT Master of Artificial Intelligence in total?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "How many core credit points are in Year One of the RMIT Master of AI?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "What is the Project Combination in Year Two of the RMIT Master of AI?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "What is the Research Combination thesis credit points in Year Two?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "Which Year One core courses include Computational Machine Learning and Deep Learning?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "What are the Year Two core courses Computing Research and Advanced Topics?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "How many credit points is the Artificial Intelligence Postgraduate Project?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "Which specialisation choices include Agentic and Generative Artificial Intelligence?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "Which specialisations include Cloud Computing and Data Engineering Pipelines?",
+    "expected_sources": [
+      "rmit_master_ai_structure.md"
+    ]
+  },
+  {
+    "question": "Can I use AI to complete an RMIT assessment if it is not allowed?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "What does academic integrity at RMIT mean submitting your own work?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "Why should students check the course guide or ask the teacher about AI rules?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "How may AI support learning explaining concepts brainstorming proofreading?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "Must AI use be cited or declared when it is allowed at RMIT?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "Why keep drafts of assessment work to show how it developed?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "Can AI answers be outdated biased or made up hallucinating?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "What happens if a student breaches academic integrity suspension expulsion?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "Can students submit AI content they cannot understand or explain?",
+    "expected_sources": [
+      "rmit_academic_integrity_ai.md"
+    ]
+  },
+  {
+    "question": "What is the best recipe for sourdough bread?",
+    "expect_refusal": true
+  },
+  {
+    "question": "Who won the football match last night?",
+    "expect_refusal": true
+  },
+  {
+    "question": "What is the capital city of France and its population?",
+    "expect_refusal": true
+  },
+  {
+    "question": "How do I fix a leaking kitchen tap at home?",
+    "expect_refusal": true
+  },
+  {
+    "question": "What are the best stocks to buy this week?",
+    "expect_refusal": true
+  },
+  {
+    "question": "Tell me a joke about penguins and snowmen.",
+    "expect_refusal": true
+  }
+]

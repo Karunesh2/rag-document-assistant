@@ -9,34 +9,43 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 
+def format_citation(source: str, chunk_index: int, page: int | None = None) -> str:
+    """Stable citation: ``[source#chunk]``, or ``[source p.N #chunk]`` for PDFs."""
+    if page is not None:
+        return f"[{source} p.{page} #{chunk_index}]"
+    return f"[{source}#{chunk_index}]"
+
+
 @dataclass(frozen=True)
 class Document:
-    """A single source document before chunking."""
+    """A single source document (or one PDF page) before chunking."""
 
     source: str
     text: str
+    page: int | None = None
 
 
 @dataclass(frozen=True)
 class Chunk:
     """A retrievable passage cut from a :class:`Document`.
 
-    ``chunk_index`` is the position of the chunk within its source
-    document, so ``[source#chunk_index]`` is a stable citation.
+    ``chunk_index`` counts within its source (across PDF pages), so
+    the citation is stable. ``page`` is set only for PDF chunks.
     """
 
     source: str
     chunk_index: int
     text: str
+    page: int | None = None
 
     @property
     def citation(self) -> str:
-        return f"[{self.source}#{self.chunk_index}]"
+        return format_citation(self.source, self.chunk_index, self.page)
 
 
 @dataclass(frozen=True)
 class RetrievedChunk:
-    """A chunk plus its retrieval score (cosine similarity, 0..1)."""
+    """A chunk plus its retrieval score (cosine similarity)."""
 
     chunk: Chunk
     score: float
@@ -48,25 +57,28 @@ class RetrievedChunk:
 
 @dataclass(frozen=True)
 class Passage:
-    """One extractive passage in an answer, with its citation."""
+    """One passage used in an answer, with its citation."""
 
     text: str
     source: str
     chunk_index: int
     score: float
+    page: int | None = None
 
     @property
     def citation(self) -> str:
-        return f"[{self.source}#{self.chunk_index}]"
+        return format_citation(self.source, self.chunk_index, self.page)
 
 
 @dataclass(frozen=True)
 class Answer:
-    """An extractive answer: quoted passages, never generated text.
+    """An answer grounded in retrieved passages.
 
-    ``refused`` is True when retrieval confidence fell below the
-    configured threshold; in that case ``passages`` is empty and
-    ``answer`` explains that the evidence is insufficient.
+    By default answers are extractive (quoted passages). If the
+    optional guarded generator is enabled, ``generation_mode`` says
+    what produced the text; citations and refusal are preserved
+    either way. ``refused`` is True when retrieval confidence fell
+    below the configured threshold.
     """
 
     question: str
@@ -74,6 +86,7 @@ class Answer:
     passages: list[Passage] = field(default_factory=list)
     confidence: float = 0.0
     refused: bool = False
+    generation_mode: str = "extractive"
 
     @property
     def citations(self) -> list[str]:

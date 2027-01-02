@@ -6,7 +6,7 @@ from rag_assistant.ingestion import documents_from_texts, load_documents
 def test_load_documents_reads_txt_and_md_only(tmp_path):
     (tmp_path / "a.md").write_text("# Alpha\ncontent", encoding="utf-8")
     (tmp_path / "b.txt").write_text("bravo content", encoding="utf-8")
-    (tmp_path / "c.pdf").write_text("not supported", encoding="utf-8")
+    (tmp_path / "c.docx").write_text("not supported", encoding="utf-8")
     (tmp_path / "empty.md").write_text("   ", encoding="utf-8")
 
     docs = load_documents(tmp_path)

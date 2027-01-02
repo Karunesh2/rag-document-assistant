@@ -1,16 +1,19 @@
 {
-  "num_questions": 14,
+  "num_questions": 60,
+  "num_answerable": 54,
+  "num_refusal_questions": 6,
   "retriever": "tfidf-cosine",
   "chunk_size_words": 120,
   "overlap_words": 30,
   "min_confidence": 0.1,
   "metrics": {
-    "recall@1": 0.9286,
+    "recall@1": 0.9815,
     "recall@3": 1.0,
     "recall@5": 1.0,
-    "mrr": 0.9643,
-    "citation_hit_rate": 0.9286,
-    "refusal_rate": 0.0
+    "mrr": 0.9907,
+    "citation_hit_rate": 0.9815,
+    "refusal_rate": 0.0,
+    "refusal_accuracy": 0.8333
   },
   "per_question": [
     {
@@ -28,7 +31,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2434
+      "confidence": 0.2474
     },
     {
       "question": "Which engineered features describe a fall pattern in accelerometer windows?",
@@ -45,7 +48,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2368
+      "confidence": 0.2407
     },
     {
       "question": "Why split fall detection data by person instead of by random window?",
@@ -62,7 +65,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.1742
+      "confidence": 0.1776
     },
     {
       "question": "What privacy advantage do accelerometers have over cameras for fall monitoring?",
@@ -79,7 +82,91 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2328
+      "confidence": 0.2314
+    },
+    {
+      "question": "What does the ADXL345 accelerometer measure along the x y and z axes?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "rag_systems.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1457
+    },
+    {
+      "question": "What pattern does a real fall show with free-fall dip impact peak and stillness?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2997
+    },
+    {
+      "question": "Why is recall important and precision also important for a fall detector?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "rag_systems.md",
+        "rmit_academic_integrity_ai.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1564
+    },
+    {
+      "question": "Where can fall classification processing happen on the device or nearby phone?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2596
+    },
+    {
+      "question": "What should happen after impact stillness is confirmed before notifying a carer?",
+      "expected_sources": [
+        "fall_detection.md"
+      ],
+      "ranked_sources": [
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2063
     },
     {
       "question": "What is hallucination in a language model and how does retrieval grounding help?",
@@ -90,13 +177,13 @@
         "rag_systems.md",
         "fall_detection.md",
         "rag_systems.md",
-        "rag_systems.md",
-        "ml_evaluation.md"
+        "ml_evaluation.md",
+        "rag_systems.md"
       ],
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2464
+      "confidence": 0.2486
     },
     {
       "question": "Why should chunks overlap and keep their source document metadata?",
@@ -113,7 +200,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2461
+      "confidence": 0.2419
     },
     {
       "question": "What is the vocabulary mismatch weakness of TF-IDF retrieval compared with embeddings?",
@@ -123,13 +210,13 @@
       "ranked_sources": [
         "rag_systems.md",
         "rag_systems.md",
-        "fall_detection.md",
-        "rag_systems.md"
+        "rag_systems.md",
+        "fall_detection.md"
       ],
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2796
+      "confidence": 0.28
     },
     {
       "question": "How do recall at k and mean reciprocal rank evaluate a RAG system?",
@@ -146,7 +233,86 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2151
+      "confidence": 0.2152
+    },
+    {
+      "question": "What are the offline indexing and online querying halves of a RAG pipeline?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1947
+    },
+    {
+      "question": "Why are chunks that are too large or too small bad for retrieval quality?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2205
+    },
+    {
+      "question": "How does a TF-IDF index score chunks by keyword overlap and cosine similarity?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3356
+    },
+    {
+      "question": "What does citation hit rate check in the final RAG answer?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "fall_detection.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2507
+    },
+    {
+      "question": "What should a RAG system do when nothing retrieved is relevant refusal?",
+      "expected_sources": [
+        "rag_systems.md"
+      ],
+      "ranked_sources": [
+        "rag_systems.md",
+        "rag_systems.md",
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.187
     },
     {
       "question": "What should be on the checklist before moving to Melbourne for a master's degree?",
@@ -155,6 +321,7 @@
       ],
       "ranked_sources": [
         "melbourne_study_planning.md",
+        "rmit_master_ai_structure.md",
         "melbourne_study_planning.md",
         "melbourne_study_planning.md",
         "melbourne_study_planning.md"
@@ -162,7 +329,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.27
+      "confidence": 0.2658
     },
     {
       "question": "How does the myki card and the Free Tram Zone work in Melbourne?",
@@ -179,7 +346,7 @@
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2811
+      "confidence": 0.2852
     },
     {
       "question": "How should study planning be built around assignment deadlines and exams?",
@@ -188,13 +355,111 @@
       ],
       "ranked_sources": [
         "melbourne_study_planning.md",
+        "rmit_master_ai_structure.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1883
+    },
+    {
+      "question": "Why inspect longer-term Melbourne rentals in person instead of trusting listing photos?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "rag_systems.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2827
+    },
+    {
+      "question": "What is the largest line item in a student budget rent groceries transport?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3258
+    },
+    {
+      "question": "How does weekly revision beat rereading everything the night before an exam?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
         "melbourne_study_planning.md",
         "melbourne_study_planning.md"
       ],
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.1933
+      "confidence": 0.2835
+    },
+    {
+      "question": "Where can students find study partners clubs course group chats hackathons?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2852
+    },
+    {
+      "question": "What digital copies of passport visa enrolment lease should be backed up?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2949
+    },
+    {
+      "question": "Why do suburbs on a direct tram or train line beat a cheaper room with long commuting?",
+      "expected_sources": [
+        "melbourne_study_planning.md"
+      ],
+      "ranked_sources": [
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3273
     },
     {
       "question": "What is data leakage and how does it make model evaluation lie?",
@@ -205,13 +470,13 @@
         "ml_evaluation.md",
         "ml_evaluation.md",
         "fall_detection.md",
-        "ml_evaluation.md",
-        "rag_systems.md"
+        "rag_systems.md",
+        "ml_evaluation.md"
       ],
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.1573
+      "confidence": 0.1592
     },
     {
       "question": "Why can accuracy be misleading with imbalanced data and a rare class?",
@@ -223,12 +488,12 @@
         "fall_detection.md",
         "ml_evaluation.md",
         "ml_evaluation.md",
-        "fall_detection.md"
+        "rmit_master_ai_structure.md"
       ],
       "first_hit_rank": 1,
       "citation_hit": true,
       "refused": false,
-      "confidence": 0.2592
+      "confidence": 0.2595
     },
     {
       "question": "What is the difference between precision and recall?",
@@ -245,7 +510,493 @@
       "first_hit_rank": 2,
       "citation_hit": false,
       "refused": false,
-      "confidence": 0.1853
+      "confidence": 0.1871
+    },
+    {
+      "question": "Why should every machine learning project start with a simple baseline?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "rag_systems.md",
+        "rmit_master_ai_structure.md",
+        "rag_systems.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2363
+    },
+    {
+      "question": "What are train validation and test sets used for in model evaluation?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "rag_systems.md",
+        "rag_systems.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1581
+    },
+    {
+      "question": "How does scaling features using whole dataset statistics cause leakage?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2642
+    },
+    {
+      "question": "What does the F1 score balance and what does a confusion matrix show?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "fall_detection.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.1939
+    },
+    {
+      "question": "Why does cross-validation give a more stable estimate than a single split?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.264
+    },
+    {
+      "question": "What should honest reporting include dataset size split strategy baseline limitations?",
+      "expected_sources": [
+        "ml_evaluation.md"
+      ],
+      "ranked_sources": [
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "rmit_master_ai_structure.md",
+        "fall_detection.md",
+        "ml_evaluation.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2958
+    },
+    {
+      "question": "How many credit points is the RMIT Master of Artificial Intelligence in total?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "melbourne_study_planning.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.4218
+    },
+    {
+      "question": "How many core credit points are in Year One of the RMIT Master of AI?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3962
+    },
+    {
+      "question": "What is the Project Combination in Year Two of the RMIT Master of AI?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_academic_integrity_ai.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3265
+    },
+    {
+      "question": "What is the Research Combination thesis credit points in Year Two?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3754
+    },
+    {
+      "question": "Which Year One core courses include Computational Machine Learning and Deep Learning?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "ml_evaluation.md",
+        "fall_detection.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3468
+    },
+    {
+      "question": "What are the Year Two core courses Computing Research and Advanced Topics?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3484
+    },
+    {
+      "question": "How many credit points is the Artificial Intelligence Postgraduate Project?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.4534
+    },
+    {
+      "question": "Which specialisation choices include Agentic and Generative Artificial Intelligence?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "melbourne_study_planning.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.4093
+    },
+    {
+      "question": "Which specialisations include Cloud Computing and Data Engineering Pipelines?",
+      "expected_sources": [
+        "rmit_master_ai_structure.md"
+      ],
+      "ranked_sources": [
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "fall_detection.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3601
+    },
+    {
+      "question": "Can I use AI to complete an RMIT assessment if it is not allowed?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3349
+    },
+    {
+      "question": "What does academic integrity at RMIT mean submitting your own work?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rag_systems.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2935
+    },
+    {
+      "question": "Why should students check the course guide or ask the teacher about AI rules?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3084
+    },
+    {
+      "question": "How may AI support learning explaining concepts brainstorming proofreading?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_academic_integrity_ai.md",
+        "ml_evaluation.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2921
+    },
+    {
+      "question": "Must AI use be cited or declared when it is allowed at RMIT?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3214
+    },
+    {
+      "question": "Why keep drafts of assessment work to show how it developed?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "melbourne_study_planning.md",
+        "ml_evaluation.md",
+        "rag_systems.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2697
+    },
+    {
+      "question": "Can AI answers be outdated biased or made up hallucinating?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rag_systems.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.3021
+    },
+    {
+      "question": "What happens if a student breaches academic integrity suspension expulsion?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "ml_evaluation.md",
+        "ml_evaluation.md",
+        "melbourne_study_planning.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2471
+    },
+    {
+      "question": "Can students submit AI content they cannot understand or explain?",
+      "expected_sources": [
+        "rmit_academic_integrity_ai.md"
+      ],
+      "ranked_sources": [
+        "rmit_academic_integrity_ai.md",
+        "rmit_academic_integrity_ai.md",
+        "rmit_master_ai_structure.md",
+        "rmit_master_ai_structure.md"
+      ],
+      "first_hit_rank": 1,
+      "citation_hit": true,
+      "refused": false,
+      "confidence": 0.2807
+    },
+    {
+      "question": "What is the best recipe for sourdough bread?",
+      "expect_refusal": true,
+      "refused": true,
+      "confidence": 0.0911
+    },
+    {
+      "question": "Who won the football match last night?",
+      "expect_refusal": true,
+      "refused": true,
+      "confidence": 0.0651
+    },
+    {
+      "question": "What is the capital city of France and its population?",
+      "expect_refusal": true,
+      "refused": true,
+      "confidence": 0.0762
+    },
+    {
+      "question": "How do I fix a leaking kitchen tap at home?",
+      "expect_refusal": true,
+      "refused": true,
+      "confidence": 0.069
+    },
+    {
+      "question": "What are the best stocks to buy this week?",
+      "expect_refusal": true,
+      "refused": false,
+      "confidence": 0.1288
+    },
+    {
+      "question": "Tell me a joke about penguins and snowmen.",
+      "expect_refusal": true,
+      "refused": true,
+      "confidence": 0.0
     }
-  ]
+  ],
+  "comparison": {
+    "tfidf": {
+      "retriever": "tfidf-cosine",
+      "metrics": {
+        "recall@1": 0.9815,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9907,
+        "citation_hit_rate": 0.9815,
+        "refusal_rate": 0.0,
+        "refusal_accuracy": 0.8333
+      },
+      "num_questions": 60,
+      "num_answerable": 54,
+      "num_refusal_questions": 6
+    },
+    "embeddings": {
+      "retriever": "lsa-embeddings",
+      "metrics": {
+        "recall@1": 0.9815,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9907,
+        "citation_hit_rate": 1.0,
+        "refusal_rate": 0.0,
+        "refusal_accuracy": 0.1667
+      },
+      "num_questions": 60,
+      "num_answerable": 54,
+      "num_refusal_questions": 6
+    },
+    "hybrid": {
+      "retriever": "hybrid-tfidf-lsa",
+      "metrics": {
+        "recall@1": 0.9815,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9907,
+        "citation_hit_rate": 1.0,
+        "refusal_rate": 0.0,
+        "refusal_accuracy": 0.1667
+      },
+      "num_questions": 60,
+      "num_answerable": 54,
+      "num_refusal_questions": 6
+    }
+  }
 }
